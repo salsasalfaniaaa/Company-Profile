@@ -1,0 +1,289 @@
+/* =========================================================
+   TENTANG-PERUSAHAAN.CSS (Updated with In-Card Image Layout)
+   ========================================================= */
+
+* {
+  box-sizing: border-box;
+}
+
+.about-section {
+  width: 100%;
+  min-height: 100vh;
+  padding: 80px 20px;
+  background-color: #f8fafc;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  position: relative;
+  z-index: 5;
+}
+
+.container {
+  max-width: 1200px;
+  width: 100%;
+  margin: 0 auto;
+}
+
+/* SECTION HEADER */
+.section-header {
+  text-align: center;
+  margin-bottom: 45px;
+}
+
+.sub-title {
+  font-size: 0.85rem;
+  font-weight: 800;
+  color: #d89319;
+  letter-spacing: 2px;
+  text-transform: uppercase;
+  display: block;
+  margin-bottom: 5px;
+}
+
+.section-header h2 {
+  font-size: 2.2rem;
+  font-weight: 800;
+  color: #203e7a;
+}
+
+.section-header .text-teal {
+  color: #59b0ba;
+}
+
+.header-line {
+  width: 80px;
+  height: 4px;
+  background: linear-gradient(to right, #d89319, #59b0ba);
+  margin: 12px auto 0 auto;
+  border-radius: 2px;
+}
+
+/* WRAPPER KARTU UTAMA */
+.about-cards-wrapper {
+  display: flex;
+  flex-direction: column;
+  gap: 25px;
+  margin-bottom: 40px;
+}
+
+/* ABOUT CARD (BERISI TEKS DI KIRI & GAMBAR DI KANAN) */
+.about-card {
+  background-color: #ffffff;
+  padding: 28px;
+  border-radius: 16px;
+  box-shadow: 0 10px 25px rgba(32, 62, 122, 0.05);
+  border-left: 5px solid #203e7a;
+  display: grid;
+  grid-template-columns: 1fr 280px; /* Teks mengambil sisa ruang, Gambar 280px */
+  gap: 25px;
+  align-items: center;
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.about-card:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 15px 35px rgba(32, 62, 122, 0.1);
+}
+
+.about-card.main-card { border-left-color: #59b0ba; }
+.about-card.history-card { border-left-color: #d89319; }
+
+/* KONTEN TEKS DALAM KARTU */
+.card-content {
+  display: flex;
+  flex-direction: column;
+}
+
+.card-icon {
+  width: 48px;
+  height: 48px;
+  background: rgba(89, 176, 186, 0.1);
+  color: #203e7a;
+  border-radius: 12px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 1.3rem;
+  margin-bottom: 15px;
+}
+
+.about-card h3 {
+  font-size: 1.25rem;
+  font-weight: 700;
+  color: #203e7a;
+  margin-bottom: 12px;
+}
+
+.about-card p {
+  font-size: 0.92rem;
+  line-height: 1.65;
+  color: #475569;
+  margin: 0;
+}
+
+/* CONTAINER GAMBAR DALAM KARTU */
+.card-image {
+  width: 100%;
+  height: 100%;
+  min-height: 180px;
+  border-radius: 12px;
+  overflow: hidden;
+}
+
+.card-image img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  display: block;
+}
+
+/* BIDANG USAHA BOX */
+.business-fields-box {
+  background-color: #ffffff;
+  padding: 30px;
+  border-radius: 16px;
+  box-shadow: 0 10px 25px rgba(32, 62, 122, 0.05);
+}
+
+.business-fields-box h3 {
+  font-size: 1.25rem;
+  font-weight: 700;
+  color: #203e7a;
+  margin-bottom: 25px;
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+
+.business-fields-box h3 i { color: #d89319; }
+
+.fields-grid {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 20px;
+}
+
+/* ITEM BIDANG USAHA (GRID 2 KOLOM INTERNAL: KONTEN & GAMBAR) */
+.field-item {
+  background-color: #f8fafc;
+  padding: 20px;
+  border-radius: 14px;
+  border: 1px solid #e2e8f0;
+  display: grid;
+  grid-template-columns: 1fr 110px; /* Teks di kiri, Gambar 110px di kanan */
+  gap: 15px;
+  align-items: center;
+  transition: all 0.3s ease;
+}
+
+.field-item:hover {
+  background-color: #ffffff;
+  border-color: #59b0ba;
+  box-shadow: 0 8px 20px rgba(89, 176, 186, 0.15);
+  transform: translateY(-3px);
+}
+
+.field-content {
+  display: flex;
+  flex-direction: column;
+}
+
+.field-icon-wrapper {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  margin-bottom: 8px;
+}
+
+.field-item i {
+  font-size: 1.2rem;
+  color: #59b0ba;
+  background: rgba(89, 176, 186, 0.12);
+  width: 36px;
+  height: 36px;
+  border-radius: 8px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  flex-shrink: 0;
+}
+
+.field-item h4 {
+  font-size: 0.95rem;
+  font-weight: 700;
+  color: #203e7a;
+  margin: 0;
+}
+
+.field-item p {
+  font-size: 0.8rem;
+  line-height: 1.45;
+  color: #64748b;
+  margin: 0;
+}
+
+/* GAMBAR DI DALAM KOTAK BIDANG USAHA */
+.field-image {
+  width: 100%;
+  height: 90px;
+  border-radius: 10px;
+  overflow: hidden;
+}
+
+.field-image img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  display: block;
+}
+
+/* KHUSUS KARTU KE-5 (JURNAL PUBLISHING) */
+.fields-grid .featured-item {
+  grid-column: 1 / -1;
+  justify-self: center;
+  width: 100%;
+  max-width: 85%;
+  grid-template-columns: 1fr 140px; /* Gambar sedikit lebih lebar untuk kartu tengah */
+  background: linear-gradient(135deg, #f8fafc 0%, #f1f5f9 100%);
+  border: 1px solid #cbd5e1;
+}
+
+.title-with-badge {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  flex-wrap: wrap;
+}
+
+.badge-coming-soon {
+  background-color: #d89319;
+  color: #ffffff;
+  font-size: 0.65rem;
+  font-weight: 800;
+  padding: 3px 9px;
+  border-radius: 20px;
+  text-transform: uppercase;
+  letter-spacing: 0.5px;
+}
+
+/* RESPONSIVE DESAIN */
+@media (max-width: 850px) {
+  .fields-grid {
+    grid-template-columns: 1fr;
+  }
+  
+  .fields-grid .featured-item {
+    max-width: 100%;
+    grid-template-columns: 1fr 110px;
+  }
+}
+
+@media (max-width: 500px) {
+  .field-item {
+    grid-template-columns: 1fr; /* Di layar HP tumpuk vertikal */
+  }
+
+  .field-image {
+    height: 140px;
+  }
+}

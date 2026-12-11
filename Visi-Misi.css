@@ -1,0 +1,207 @@
+/* =========================================================
+   VISI & MISI SECTION (FIXED LAYOUT & RESPONSIVE)
+   ========================================================= */
+
+.vision-mission-section {
+  width: 100%;
+  padding: 60px 0;
+  background-color: #f8fafc;
+  box-sizing: border-box;
+}
+
+/* CONTAINER KHUSUS UNTUK MEMASTIKAN LEBAR PROPORIONAL */
+.vismis-container {
+  width: 90%;
+  max-width: 1200px;
+  margin: 0 auto;
+}
+
+.text-teal {
+  color: #59b0ba;
+}
+
+.text-center {
+  text-align: center;
+}
+
+.sub-title {
+  color: #d97706;
+  font-weight: 800;
+  font-size: 0.85rem;
+  letter-spacing: 1.5px;
+}
+
+/* --- 1. KARTU VISI --- */
+.vision-card {
+  background: linear-gradient(135deg, #ffffff 0%, #f0fdfa 100%);
+  border: 1px solid #ccfbf1;
+  border-radius: 20px;
+  padding: 35px 40px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 30px;
+  box-shadow: 0 10px 30px rgba(89, 176, 186, 0.08);
+  margin-top: 25px;
+  margin-bottom: 40px;
+}
+
+.vision-content {
+  flex: 1;
+}
+
+.vision-badge {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  background-color: #e0f2f1;
+  color: #00796b;
+  font-size: 0.8rem;
+  font-weight: 800;
+  padding: 6px 14px;
+  border-radius: 20px;
+  margin-bottom: 15px;
+}
+
+.vision-quote {
+  font-size: 1.15rem;
+  line-height: 1.7;
+  color: #1e293b;
+  font-weight: 500;
+  margin: 0;
+  border-left: 4px solid #59b0ba;
+  padding-left: 20px;
+}
+
+.vision-quote strong {
+  color: #203e7a;
+}
+
+.vision-img-wrap {
+  width: 280px;
+  height: 170px;
+  flex-shrink: 0;
+  border-radius: 14px;
+  overflow: hidden;
+  box-shadow: 0 6px 16px rgba(0,0,0,0.08);
+}
+
+.vision-img-wrap img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  display: block;
+}
+
+/* --- 2. KARTU MISI --- */
+.mission-wrapper {
+  background: #ffffff;
+  border-radius: 20px;
+  border: 1px solid #e2e8f0;
+  padding: 40px;
+  box-shadow: 0 10px 30px rgba(32, 62, 122, 0.04);
+}
+
+.mission-header {
+  margin-bottom: 30px;
+}
+
+.mission-sub {
+  color: #d97706;
+  font-size: 0.85rem;
+  font-weight: 800;
+  letter-spacing: 1px;
+}
+
+.mission-header h3 {
+  font-size: 1.25rem;
+  font-weight: 800;
+  color: #203e7a;
+  margin-top: 6px;
+}
+
+/* GRID 2 KOLOM KARTU MISI */
+.mission-grid {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 20px;
+}
+
+.mission-card {
+  background: #f8fafc;
+  border: 1px solid #e2e8f0;
+  border-radius: 14px;
+  padding: 20px 22px;
+  display: flex;
+  align-items: flex-start;
+  gap: 16px;
+  transition: all 0.3s ease;
+}
+
+.mission-card:hover {
+  background: #ffffff;
+  border-color: #59b0ba;
+  transform: translateY(-3px);
+  box-shadow: 0 8px 20px rgba(89, 176, 186, 0.12);
+}
+
+.mission-number {
+  width: 42px;
+  height: 42px;
+  background: linear-gradient(135deg, #203e7a 0%, #59b0ba 100%);
+  color: #ffffff;
+  font-weight: 800;
+  font-size: 1rem;
+  border-radius: 10px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  flex-shrink: 0;
+  box-shadow: 0 4px 10px rgba(32, 62, 122, 0.15);
+}
+
+.mission-body h4 {
+  font-size: 0.98rem;
+  font-weight: 800;
+  color: #203e7a;
+  margin: 0 0 6px 0;
+}
+
+.mission-body p {
+  font-size: 0.85rem;
+  color: #64748b;
+  line-height: 1.55;
+  margin: 0;
+}
+
+/* RESPONSIVE DESKTOP & MOBILE */
+@media (max-width: 992px) {
+  .vision-card {
+    flex-direction: column;
+    padding: 25px;
+  }
+  
+  .vision-img-wrap {
+    width: 100%;
+    height: 200px;
+  }
+
+  .mission-grid {
+    grid-template-columns: 1fr;
+  }
+}
+
+@media (max-width: 576px) {
+  .vismis-container {
+    width: 95%;
+  }
+
+  .mission-wrapper {
+    padding: 20px 15px;
+  }
+
+  .mission-card {
+    flex-direction: column;
+    gap: 10px;
+  }
+}
